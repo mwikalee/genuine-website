@@ -15,7 +15,7 @@ function App() {
       <header className="navbar">
       <a href="/" className="logo">
   <img src="/GBLogof.jpg" alt="" />
-  <span>GENUINE<span className="logo-dot">.</span></span>
+  <span>GENUINE BRANDS<span className="logo-dot">.</span></span>
 </a>
         <button
           ref={menuButtonRef}
@@ -51,7 +51,7 @@ function App() {
         </nav>
 
         <a
-  href="https://wa.me/254111502020?text=Hello%20Genuine%2C%20I%27d%20like%20to%20request%20a%20quote."
+  href="https://wa.me/254111502020?text=Hello%20Genuine%20Brands%2C%20I%27d%20like%20to%20request%20a%20quote."
   target="_blank"
   rel="noreferrer"
   className="nav-cta"
@@ -86,7 +86,7 @@ function App() {
             </a>
 
             <a
-  href="https://wa.me/254111502020?text=Hello%20Genuine%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+  href="https://wa.me/254111502020?text=Hello%20Genuine%20Brands%2C%20I%27d%20like%20to%20make%20an%20enquiry."
   target="_blank"
   rel="noreferrer"
   className="secondary-button"
@@ -107,7 +107,7 @@ function App() {
           <div className="image-card image-card-main">
           <img
   src="/GD Shirt.jpg"
-  alt="Genuine branded shirt"
+  alt="Genuine Brands branded shirt"
 />
             <div className="image-caption">
               <span aria-hidden="true">01 /</span> Branded apparel
@@ -117,7 +117,7 @@ function App() {
           <div className="image-card image-card-small">
             <img
   src="/GB Umbrellas.jpg"
-  alt="Genuine branded umbrella"
+  alt="Genuine Brands branded umbrella"
 />
           </div>
 
@@ -155,7 +155,7 @@ function App() {
 
         <div className="about-content">
           <p>
-            Genuine helps businesses make lasting impressions through
+            Genuine Brands helps businesses make lasting impressions through
             promotional products, corporate gifts and branded merchandise.
             We bring your brand closer to the people who matter.
           </p>
@@ -185,7 +185,7 @@ function App() {
             <div className="product-image">
               <img
   src="/GD Pen.jpg"
-  alt="Genuine branded pen"
+  alt="Genuine Brands branded pen"
 />
               <span className="product-number" aria-hidden="true">01</span>
             </div>
@@ -202,7 +202,7 @@ function App() {
             <div className="product-image">
               <img
   src="/GD Water Bottle.jpg"
-  alt="Genuine branded water bottle"
+  alt="Genuine Brands branded water bottle"
 />
               <span className="product-number" aria-hidden="true">02</span>
             </div>
@@ -219,7 +219,7 @@ function App() {
             <div className="product-image">
              <img
   src="/GD Shopping Bag.jpg"
-  alt="Genuine branded shopping bag"
+  alt="Genuine Brands branded shopping bag"
 />
               <span className="product-number" aria-hidden="true">03</span>
             </div>
@@ -236,7 +236,7 @@ function App() {
             <div className="product-image">
              <img
   src="/GD Cups.jpg"
-  alt="Genuine branded cups"
+  alt="Genuine Brands branded cups"
 />
               <span className="product-number" aria-hidden="true">04</span>
             </div>
@@ -258,10 +258,10 @@ function App() {
         </div>
       </section>
 
-      {/* Why Choose Genuine */}
+      {/* Why Choose Genuine Brands */}
       <section className="why-section">
         <div className="why-heading">
-          <span className="section-label">THE GENUINE DIFFERENCE</span>
+          <span className="section-label">THE GENUINE BRANDS DIFFERENCE</span>
           <h2>
             Your brand deserves
             <br />
@@ -349,7 +349,7 @@ function App() {
       {/* Contact Call to Action */}
       <section className="contact-section" id="contact">
         <div className="contact-content">
-          <span className="section-label">LET'S MAKE IT GENUINE</span>
+          <span className="section-label">LET'S MAKE IT WITH GENUINE BRANDS</span>
           <h2>
             Ready to make
             <br />
@@ -388,7 +388,7 @@ function App() {
         <div className="footer-main">
           <div className="footer-brand">
             <a href="#home" className="logo">
-              GENUINE<span>.</span>
+              GENUINE BRANDS<span>.</span>
             </a>
             <p>
               Promotional products and corporate gifts
@@ -414,7 +414,7 @@ function App() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Genuine. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Genuine Brands. All rights reserved.</p>
           <a href="#home">Back to top ↑</a>
         </div>
       </footer>
