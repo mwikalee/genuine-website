@@ -70,14 +70,15 @@ function App() {
           </div>
 
           <h1>
-            Make your brand
+            Turn your brand
             <br />
-            <span>impossible</span> to ignore.
+            <span>into an experience.</span>
           </h1>
 
           <p className="hero-description">
-            Thoughtfully branded promotional products that put your
-            business in people's hands and keep your brand remembered.
+            Genuine Brands designs and supplies custom apparel, corporate gifts,
+            event branding and promotional products that make your business
+            visible wherever people work, meet and celebrate.
           </p>
 
           <div className="hero-actions">
@@ -135,10 +136,10 @@ function App() {
 
       {/* Bottom information strip */}
       <section className="intro-strip">
-        <p>BRANDS THAT STAY WITH YOU.</p>
-        <span>Promotional products</span>
+        <p>FROM YOUR IDEA TO YOUR BRAND.</p>
+        <span>Branded apparel</span>
         <span>Corporate gifts</span>
-        <span>Custom branding</span>
+        <span>Events & promotions</span>
       </section>
 
       
@@ -155,9 +156,9 @@ function App() {
 
         <div className="about-content">
           <p>
-            Genuine Brands helps businesses make lasting impressions through
-            promotional products, corporate gifts and branded merchandise.
-            We bring your brand closer to the people who matter.
+            From branded workwear and everyday giveaways to tents, banners,
+            drinkware and executive gifts, we help your brand show up
+            consistently, professionally and memorably.
           </p>
 
           <a href="#contact" className="text-link">
@@ -175,8 +176,8 @@ function App() {
           </div>
 
           <p>
-            Explore a selection of promotional products and corporate
-            gifts that help keep your brand visible.
+            We source, customise and deliver promotional products for teams,
+            events, campaigns and corporate gifting.
           </p>
         </div>
 
@@ -248,6 +249,57 @@ function App() {
               <span className="product-arrow" aria-hidden="true">↗</span>
             </div>
           </article>
+
+          <article className="product-card">
+            <div className="product-image">
+              <img
+                src="/tent.jpeg"
+                alt="Branded promotional tent"
+              />
+              <span className="product-number" aria-hidden="true">05</span>
+            </div>
+            <div className="product-info">
+              <div>
+                <h3>Branded Tents</h3>
+                <p>Outdoor tents for events and activations</p>
+              </div>
+              <span className="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article className="product-card">
+            <div className="product-image">
+              <img
+                src="/Banner 1.jpeg"
+                alt="Branded promotional banner"
+              />
+              <span className="product-number" aria-hidden="true">06</span>
+            </div>
+            <div className="product-info">
+              <div>
+                <h3>Promotional Banners</h3>
+                <p>Roll-ups and branded event banners</p>
+              </div>
+              <span className="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article className="product-card">
+            <div className="product-image">
+              <img
+                src="/overalls.jpg"
+                alt="Genuine Brands branded overalls"
+              />
+              <span className="product-number" aria-hidden="true">07</span>
+            </div>
+            <div className="product-info">
+              <div>
+                <h3>Branded Overalls</h3>
+                <p>Workwear customised for your team</p>
+              </div>
+              <span className="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
         </div>
 
         <div className="products-bottom">
@@ -255,6 +307,86 @@ function App() {
           <a href="#contact" className="text-link">
             Ask us about it <span>↗</span>
           </a>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="testimonials-section" aria-labelledby="testimonials-heading">
+        <div className="testimonials-heading">
+          <div>
+            <span className="section-label">CLIENT RESULTS</span>
+            <h2 id="testimonials-heading">Brands we’ve helped<br />make an impression.</h2>
+          </div>
+          <p>
+            A selection of real branding projects across apparel,
+            outdoor materials, drinkware and corporate merchandise.
+          </p>
+        </div>
+
+        <div className="testimonial-grid">
+          <article className="testimonial-card">
+            <img src="/gba2.jpg" alt="GBA branded apparel and merchandise" />
+            <div>
+              <h3> Customised shopping bags </h3>
+              <p>Coordinated branded apparel</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/SUCCESS Blue Caps.jpg" alt="SUCCESS branded blue caps" />
+            <div>
+              <h3>SUCCESS Caps</h3>
+              <p>Custom team headwear</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/SUCCESS Blue Umbrella.jpg" alt="SUCCESS branded blue umbrella" />
+            <div>
+              <h3>SUCCESS Umbrella</h3>
+              <p>Weather-ready brand visibility</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/SUCCESS Hoods.jpg" alt="SUCCESS branded hoodies" />
+            <div>
+              <h3>SUCCESS Hoods</h3>
+              <p>Warm branded corporate wear</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/Branded Water.jpg" alt="Custom branded bottled water" />
+            <div>
+              <h3>Branded Water</h3>
+              <p>Custom bottled water for events</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/Tees1.jfif" alt="Branded team t-shirts" />
+            <div>
+              <h3>Branded Tees</h3>
+              <p>Custom team apparel and merchandise</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/Branding 2.jpg" alt="Custom branded corporate merchandise collection" />
+            <div>
+              <h3>Brand Merchandise</h3>
+              <p>Customised products for a complete brand experience</p>
+            </div>
+          </article>
+
+          <article className="testimonial-card">
+            <img src="/Flask1.jpg" alt="Custom branded insulated flask" />
+            <div>
+              <h3>Branded Flask</h3>
+              <p>Premium drinkware for corporate gifting</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -268,8 +400,8 @@ function App() {
             to be <span>remembered.</span>
           </h2>
           <p>
-            Every interaction is an opportunity to make an impression.
-            Give your brand the visibility it deserves.
+            We combine useful products, consistent branding and quality
+            execution so every item represents your business professionally.
           </p>
         </div>
 
@@ -279,8 +411,8 @@ function App() {
             <span className="benefit-number" aria-hidden="true">01</span>
             <h3>Brand Visibility</h3>
             <p>
-              Put your brand in everyday spaces and keep it
-              in sight long after the first interaction.
+              Keep your business in the right hands and the right spaces
+              with products designed for lasting brand exposure.
             </p>
           </article>
 
@@ -289,8 +421,8 @@ function App() {
             <span className="benefit-number" aria-hidden="true">02</span>
             <h3>Personalised Touch</h3>
             <p>
-              Promotional products that help communicate
-              your brand's identity and message.
+              Every colour, logo placement and product choice is tailored
+              to communicate your brand with clarity.
             </p>
           </article>
 
@@ -299,8 +431,8 @@ function App() {
             <span className="benefit-number" aria-hidden="true">03</span>
             <h3>Memorable Gifting</h3>
             <p>
-              Make business relationships more meaningful
-              with thoughtful branded gifts.
+              Strengthen staff, client and event experiences with practical,
+              thoughtful gifts that carry real brand value.
             </p>
           </article>
         </div>
