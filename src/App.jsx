@@ -5,6 +5,24 @@ import "./index.css";
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const menuButtonRef = useRef(null);
+  const heroProducts = [
+    { image: "/01_teardrop_flag_daycare.png", name: "Teardrop flags", position: "flag", index: "01" },
+    { image: "/04_roll_up_banners_pair.png", name: "Roll-up banners", position: "rollup", index: "02" },
+    { image: "/06_beach_umbrella_with_base.png", name: "Branded beach umbrella", position: "umbrella", index: "03" },
+    { image: "/gb car.png", name: "Branded vehicle", position: "vehicle", index: "04" },
+    { image: "/lanyard.png", name: "Custom lanyards", position: "lanyard", index: "05" },
+    { image: "/11_power_bank_black.png", name: "Power banks", position: "power-bank", index: "06" },
+    { image: "/13_usb_flash_drive.png", name: "USB flash drives", position: "usb", index: "07" },
+    { image: "/17_apparel_trio_shirt_jacket_tee.png", name: "Branded apparel", position: "apparel", index: "08" },
+    { image: "/03_light_box_menu_frame.png", name: "Lightbox displays", position: "lightbox", index: "09" },
+    { image: "/10_thermos_bottle_temp_display.png", name: "Thermos bottles", position: "bottle", index: "10" },
+    { image: "/07_branded_cap.png", name: "Branded cap", position: "cap", index: "11" },
+  ];
+  const heroColumns = [
+    heroProducts.slice(0, 3),
+    heroProducts.slice(3, 7),
+    heroProducts.slice(7, 11),
+  ];
 
   return (
     <>
@@ -104,33 +122,25 @@ function App() {
 
         <div className="hero-visual">
           <div className="visual-background"></div>
-
-          <div className="image-card image-card-main">
-          <img
-  src="/GD Shirt.jpg"
-  alt="Genuine Brands branded shirt"
-/>
-            <div className="image-caption">
-              <span aria-hidden="true">01 /</span> Branded apparel
-            </div>
+          <div className="hero-film-gallery" aria-label="Featured branded products">
+            {heroColumns.map((column, columnIndex) => (
+              <div
+                className={`hero-film-strip hero-film-strip--${columnIndex + 1}`}
+                key={columnIndex}
+              >
+                <div className="hero-film-track">
+                  {[...column, ...column].map((product, index) => (
+                    <figure
+                      className="hero-film-frame"
+                      key={`${product.image}-${index}`}
+                    >
+                      <img src={product.image} alt={product.name} />
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
-
-          <div className="image-card image-card-small">
-            <img
-  src="/GB Umbrellas.jpg"
-  alt="Genuine Brands branded umbrella"
-/>
-          </div>
-
-          <div className="floating-label">
-            <span className="floating-label-icon" aria-hidden="true">✳</span>
-            <div>
-              <strong>Your Brand.</strong>
-              <small>Made memorable.</small>
-            </div>
-          </div>
-
-          <div className="visual-number" aria-hidden="true">01</div>
         </div>
       </section>
 

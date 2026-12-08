@@ -84,7 +84,7 @@ a {
 /* Hero */
 
 .hero {
-  min-height: 620px;
+  min-height: 650px;
   padding: 65px 8% 75px;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -185,112 +185,187 @@ a {
 /* Hero visuals */
 
 .hero-visual {
-  min-height: 465px;
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  min-width: 0;
+  height: 500px;
+  min-height: 500px;
+  padding: 12px;
+  overflow: hidden;
 }
 
 .visual-background {
   position: absolute;
-  width: 78%;
-  height: 85%;
-  right: 0;
-  top: 5%;
-  background: #f6f3f1;
-  border-radius: 48% 48% 4px 4px;
+  inset: 0;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 80% 15%, rgba(163, 24, 34, 0.18), transparent 38%),
+    #f7f4f1;
 }
 
-.image-card {
-  position: absolute;
-  overflow: hidden;
-  background: #eee;
-  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.12);
-}
-
-.image-card img {
-  width: 100%;
+.hero-film-gallery {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
   height: 100%;
-  object-fit: cover;
-  display: block;
+  overflow: hidden;
 }
 
-.image-card-main {
-  width: 65%;
-  height: 355px;
-  left: 8%;
-  top: 8%;
-  transform: rotate(-3deg);
+.hero-film-strip {
+  position: relative;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  padding: 9px 10px;
+  border: 2px solid rgba(23, 23, 23, 0.48);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.65);
 }
 
-.image-card-small {
-  width: 38%;
-  height: 205px;
-  right: 0;
-  bottom: 7%;
-  border: 8px solid white;
-  transform: rotate(5deg);
-}
-
-.image-caption {
+.hero-film-strip::before,
+.hero-film-strip::after {
+  content: "";
   position: absolute;
+  z-index: 3;
+  top: 0;
   bottom: 0;
-  left: 0;
+  width: 5px;
+  opacity: 0.72;
+  background: radial-gradient(
+    circle,
+    rgba(23, 23, 23, 0.95) 1.4px,
+    transparent 1.8px
+  ) center top / 5px 17px repeat-y;
+  pointer-events: none;
+}
+
+.hero-film-strip::before { left: 2px; }
+.hero-film-strip::after { right: 2px; }
+
+.hero-film-strip--1 {
+  border-color: #a31822;
+}
+
+.hero-film-strip--2 {
+  border-color: rgba(23, 23, 23, 0.58);
+  border-top-color: #a31822;
+  border-bottom-color: #a31822;
+}
+
+.hero-film-strip--3 {
+  border-color: #a31822;
+}
+
+.hero-film-track {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  animation: filmScroll 34s linear infinite;
+  will-change: transform;
+}
+
+.hero-film-strip--2 .hero-film-track {
+  animation-duration: 42s;
+  animation-direction: reverse;
+}
+
+.hero-film-strip--3 .hero-film-track {
+  animation-duration: 38s;
+}
+
+.hero-film-frame {
+  flex: 0 0 128px;
   width: 100%;
-  padding: 17px;
-  color: white;
-  font-size: 12px;
-  font-weight: 700;
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
-}
-
-.image-caption span {
-  color: #ffb4b8;
-  margin-right: 8px;
-}
-
-.floating-label {
-  position: absolute;
-  left: 0;
-  bottom: 12%;
+  min-width: 0;
+  margin: 0;
+  padding: 7px;
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 18px;
-  background: white;
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
+  justify-content: center;
+  overflow: hidden;
+  border: 1.5px solid rgba(163, 24, 34, 0.62);
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 4px 13px rgba(0, 0, 0, 0.045);
 }
 
-.floating-label-icon {
-  color: #e52b35;
-  font-size: 26px;
-}
-
-.floating-label strong,
-.floating-label small {
+.hero-film-frame img {
   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.35s ease;
 }
 
-.floating-label strong {
-  font-size: 12px;
+.hero-film-frame:hover img {
+  transform: scale(1.04);
 }
 
-.floating-label small {
-  color: #888;
-  font-size: 10px;
-  margin-top: 3px;
+.hero-film-gallery:hover .hero-film-track {
+  animation-play-state: paused;
 }
 
-.visual-number {
-  position: absolute;
-  top: 0;
-  right: 0;
-  color: #e6e1df;
-  font-family: 'Manrope', sans-serif;
-  font-size: 75px;
-  font-weight: 800;
+@keyframes filmScroll {
+  from { transform: translateY(0); }
+  to { transform: translateY(calc(-50% - 6.5px)); }
+}
+
+/* Three-column gallery responsive behavior */
+@media (max-width: 900px) {
+  .hero-visual {
+    height: 440px;
+    min-height: 440px;
+  }
+
+  .hero-film-frame {
+    flex-basis: 115px;
+  }
+
+  .hero-film-gallery {
+    gap: 9px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-visual {
+    height: 360px;
+    min-height: 360px;
+    padding: 7px;
+  }
+
+  .hero-film-gallery {
+    gap: 7px;
+  }
+
+  .hero-film-strip {
+    padding: 7px 8px;
+  }
+
+  .hero-film-frame {
+    flex-basis: 100px;
+    padding: 5px;
+  }
+
+  .hero-film-track {
+    gap: 10px;
+    animation-duration: 45s;
+  }
+
+  .hero-film-strip--2 .hero-film-track {
+    animation-duration: 52s;
+  }
+
+  .hero-film-strip--3 .hero-film-track {
+    animation-duration: 48s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-film-track {
+    animation: none;
+  }
 }
 
 /* Intro strip */
@@ -331,6 +406,7 @@ a {
   }
 
   .hero {
+    min-height: 540px;
     padding: 55px 5%;
     gap: 25px;
   }
@@ -339,13 +415,6 @@ a {
     letter-spacing: -2px;
   }
 
-  .hero-visual {
-    min-height: 390px;
-  }
-
-  .image-card-main {
-    height: 300px;
-  }
 }
 
 @media (max-width: 650px) {
@@ -381,6 +450,7 @@ a {
     display: flex;
     flex-direction: column;
     align-items: stretch;
+    min-height: 0;
     padding: 55px 6% 45px;
   }
 
@@ -398,20 +468,8 @@ a {
 
   .hero-visual {
     width: 100%;
-    min-height: 390px;
-    margin-top: 10px;
-  }
-
-  .image-card-main {
-    height: 300px;
-  }
-
-  .image-card-small {
-    height: 165px;
-  }
-
-  .visual-number {
-    font-size: 55px;
+    height: 360px;
+    min-height: 360px;
   }
 
   .intro-strip {
@@ -1236,6 +1294,7 @@ a {
   }
 
   .hero {
+    min-height: 0;
     padding-top: 42px;
     padding-bottom: 35px;
   }
@@ -1246,15 +1305,8 @@ a {
   }
 
   .hero-visual {
-    min-height: clamp(300px, 95vw, 390px);
-  }
-
-  .image-card-main {
-    height: min(76vw, 300px);
-  }
-
-  .image-card-small {
-    height: min(43vw, 165px);
+    height: 360px;
+    min-height: 360px;
   }
 
   .intro-strip {
@@ -1367,7 +1419,6 @@ a {
 
 .hero-description,
 .hero-note,
-.floating-label small,
 .section-heading h2 span,
 .about-content p,
 .products-heading > p,
